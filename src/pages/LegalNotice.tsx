@@ -29,7 +29,9 @@ const LegalNotice = () => {
                     </p>
 
                     <h4 className="my-6 text-xl font-semibold text-black">Kontakt</h4>
-                    <p className="mb-4 text-base leading-relaxed text-gray-800">E-Mail: hi [at] veloclubband.de</p>
+                    <p className="mb-4 text-base leading-relaxed text-gray-800">
+                        E-Mail: hi [at] veloclubband [dot] de
+                    </p>
 
                     <h4 className="my-6 text-xl font-semibold text-black">Vertreten durch die Gesellschafter</h4>
                     <p className="mb-4 text-base leading-relaxed text-gray-800">

@@ -45,7 +45,7 @@ const Privacy = () => {
                         Mechlerstraße 4<br />
                         04105 Leipzig
                         <br />
-                        E-Mail: hi [at] veloclubband.de
+                        E-Mail: hi [at] veloclubband [dot] de
                     </p>
                 </section>
 
