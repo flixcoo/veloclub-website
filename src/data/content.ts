@@ -28,9 +28,9 @@ export const LIVE_DATES: LiveDate[] = [
         date: '22.12.2026',
         city: 'Oldenburg',
         venue: 'Oldenbloc',
-        description: 'Weihnachtskonzert',
+        description: 'Akustikkonzert',
         button: {text: 'Info', url: 'https://www.instagram.com/oldenbloc/'},
-        activate: false,
+        activate: true,
     },
 ];
 
