@@ -1,4 +1,5 @@
 import {BrowserRouter, Route, Routes} from 'react-router-dom';
+import Banner from './components/Banner';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import Home from './pages/Home';
@@ -12,6 +13,7 @@ const App = () => {
         <BrowserRouter>
             <ScrollToTop />
             <div className="App flex min-h-screen flex-col bg-gray-50">
+                <Banner />
                 <Header />
                 <main className="grow">
                     <Routes>

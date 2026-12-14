@@ -10,7 +10,20 @@ import {
     FaYoutube,
 } from 'react-icons/fa';
 import {SiApplemusic, SiTidal, SiYoutubemusic} from 'react-icons/si';
-import {LabelLink, IconLink, LiveDate, Images} from './types';
+import {Banner, LabelLink, IconLink, LiveDate, Images} from './types';
+
+const winterReleaseDate = new Date(2027, 0, 1);
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+const isReleased = winterReleaseDate <= today;
+
+export const BANNER: Banner = {
+    message: isReleased ? 'Unsere neue Single "Winter" ist draußen!' : 'Unsere neue Single "Winter" kommt am 01.01.!',
+    button: {
+        text: isReleased ? 'Hier hören' : 'Hier pre-saven',
+        url: 'https://listen.music-hub.com/TCGFpT',
+    },
+};
 
 export const LIVE_DATES: LiveDate[] = [
     {

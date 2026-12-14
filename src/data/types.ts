@@ -37,3 +37,15 @@ export type Images = {
     heroImage: ImageData;
     aboutImage: ImageData;
 };
+
+export type BannerButton = {
+    text: string;
+    url: string;
+};
+
+export type Banner = {
+    message: string;
+    button?: BannerButton;
+    publishAt?: Date;
+    expireAt?: Date;
+};
