@@ -20,14 +20,14 @@ const Banner = () => {
     const button = BANNER.button;
 
     return (
-        <aside aria-label="Hinweis" className="w-full border-b border-gray-200 bg-gray-100 text-black">
+        <aside aria-label="Hinweis" className="w-full border-b border-gray-200 bg-gray-100 text-black max-lg:hidden">
             <div className="mx-auto flex max-w-275 items-center justify-center gap-3 px-6 py-2 text-xs sm:text-sm">
                 <p className="truncate">{message}</p>
                 {button && (
                     <a
                         href={button.url}
                         target={'_blank noopener noreferrer'}
-                        className="shrink-0 font-semibold whitespace-nowrap text-orange-600 underline! underline-offset-2 transition-colors duration-300 hover:text-black"
+                        className="shrink-0 whitespace-nowrap text-gray-500 underline! transition-all duration-300 hover:text-orange-600"
                     >
                         {button.text || 'Mehr'}
                     </a>
